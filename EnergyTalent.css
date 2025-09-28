@@ -1,3 +1,3 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+.nameSpacing {
+    @apply text-sm font-[600];
+}
